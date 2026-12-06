@@ -1,0 +1,6 @@
+# Install PyTorch separately for your machine. The original GPU run used 2.15.0+cu132.
+transformers==5.25.1
+huggingface_hub==2.5.0
+numpy==2.5.5
+requests>=2.32,<3
+matplotlib>=3.10,<4
